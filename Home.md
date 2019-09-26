@@ -6,6 +6,6 @@ SoundHive Live
 
 * [MVP List](https://github.com/Jore0/AudioHive/wiki/MVP-List) 
 * [Schema](https://github.com/Jore0/AudioHive/wiki/Schema)
-* Sample State 
+* [Sample State](https://github.com/Jore0/AudioHive/wiki/Sample-State) 
 * Frontend routes and components 
 * Backend routes  
