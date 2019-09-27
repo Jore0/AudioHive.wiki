@@ -2,29 +2,29 @@ The components are organized as follows:
 
 * `Root`
   * `App`
-  * * `Nav`
-  * * `Main`
+    * `Nav`
+    * `Main`
 
 The following routes, defined in `App`, will render components to the right of `Nav`.
 
 * `/`
- * `Splash`
+  * `Splash`
 * `/login`
- * `SessionForm`
+  * `SessionForm`
 * `/signup`
- * `SessionForm`
+  * `SessionForm`
 * `/tracks`
- * `TracksIndex`
- * `TrackShow`
+  * `TracksIndex`
+  * `TrackShow`
 * `/tracks/:trackId`
- * `TrackShowIndex`
+  * `TrackShowIndex`
 * `/playlists`
- * `PlaylistsIndex`
- * `PlaylistsShow`
+  * `PlaylistsIndex`
+  * `PlaylistsShow`
 * `/playlists/:playlistId`
- * `PlayListsIndexItem`
+  * `PlayListsIndexItem`
 * `/playlists/new`
- * `PlaylistsForm`
+  * `PlaylistsForm`
 * `/Playlists/:playlistId/edit`
- * `PlaylistsForm`
+  * `PlaylistsForm`
 
