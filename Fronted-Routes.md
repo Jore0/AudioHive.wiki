@@ -1,9 +1,9 @@
 The components are organized as follows:
 
 * `Root`
-* * `App`
-* * * `Nav`
-* * * `Main`
+  * `App`
+  * * `Nav`
+  * * `Main`
 
 The following routes, defined in `App`, will render components to the right of `Nav`.
 
