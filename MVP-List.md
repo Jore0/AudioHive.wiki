@@ -8,7 +8,7 @@ AudioHive,is a soundcloud clone that allows users to play music, create playlist
 * Users are restricted from certain features depending on their login status (ie: deleting songs, signing up when logged in, etc.)
 ## 3. Song CRUD (2 days)
 * Create Songs (Upload Songs)
-* Read Songs (Play Songs)
+* Read Songs on song show page(Play Songs)
 * Update Songs (Edit Song Information)
 * Delete Songs (Delete Songs/Remove song from the playlist)
 ## 4. Song Bar (2 days)
