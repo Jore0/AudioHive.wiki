@@ -18,30 +18,35 @@
                 title: "Money In The Grave",
                 artist: "Drake",
                 uploader_id: 3,
-                playlist_id: 0,
                 genre: "Hip-Hop",
+                aduio_track_url: "www.MoneyInTheGrave/drake/hiphip.com"
                 year: 2019
+                playlists_ids: [0,1]
                 },
             1: {
                 id: 0,
-                title: "",
+                title: "candyshop",
                 artist: "50 Cent",
                 uploader_id: 12,
-                playlist_id: 0,
-                genre: "Hip-Hop",                
+                aduio_track_url: "www.candyshop/50cent/hiphip.com",
+                genre: "Hip-Hop",   
+                playlists_ids: [0,1]             
                 },
             2: {
                 id: 2,
                 title: "Joker & The Thief",
                 artist: "Wolfmother",
                 uploader_id: 5,
-                playlist_id: 1,
+                playlist_ids: [0,1],
+                aduio_track_url: "www.Joker&TheThief/wolfmother/rock.com",
                 genre: "Rock",
                 },
             3: {
                 title: "Calma",
                 artist: "Farukko",
                 uploader_id: 12,
+                playlists_ids: [0,1],
+                aduio_track_url: "www.Calma/farukko/reggeton.com",
                 genre: "Regetton",
                 },
         },
@@ -51,12 +56,14 @@
                 title: "Turn Up",
                 description: "Party Music",
                 creator_id: 0,
+                song_ids:[]
                 },
             1: {
                 id: 1,
                 title: "Rock Time",
                 description: "Highschool Days",
-                creator_id: 1
+                creator_id: 1,
+                song_ids:[]
                 },
         },
         comments: {
@@ -75,6 +82,8 @@
         },
         
     ui: {
+        current_song_id: 0, 
+        current_playlist_id: 0, 
         loading: true / false,
   },
     errors: {
